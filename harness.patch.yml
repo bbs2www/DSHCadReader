@@ -1,0 +1,11 @@
+- insert:
+    - id: mcp-dshcad2024
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: dshcad2024
+        transport: stdio
+        command: 'C:\Program Files\nodejs\node.exe'
+        args:
+          - 'C:\Path\To\DSHCadReader\harness-mcp.mjs'
+        startupTimeoutMs: 10000
+        toolCallTimeoutMs: 80000

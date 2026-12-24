@@ -1,0 +1,12 @@
+# Build and packaging output
+/bin/
+/obj/
+/dist/
+/.vs/
+
+# Local verification runs, test fixtures, and AutoCAD profiles
+/.verification/
+/AGENTS.md
+/CODEX.md
+*.tmp
+*.log
