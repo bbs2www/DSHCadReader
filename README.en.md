@@ -6,6 +6,7 @@
 [![AutoCAD](https://img.shields.io/badge/AutoCAD-2021--2024-red)](#prerequisites)
 [![MCP](https://img.shields.io/badge/MCP-stdio-green)](#mcp-client-configuration)
 [![Version](https://img.shields.io/badge/version-1.23.0-orange)](CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 **DSHCadReader** is a **Model Context Protocol (MCP)** server and native **.NET plugin for AutoCAD (2021–2024)**. Driven headlessly through AutoCAD Core Console (`accoreconsole.exe`), it enables any MCP-compatible AI agent to inspect, audit, edit, unfold sheet-metal parts, preview PNGs, and export verified PDFs and CNC-ready DXFs directly on native DWG files with strict reopen verification.
 
@@ -171,3 +172,9 @@ Add the following stdio server entry to your MCP client configuration (replace t
 - Release history: [CHANGELOG.md](CHANGELOG.md)
 - Architecture & detailed reference (Chinese): [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md)
 - Installation & multi-client deployment guide (Chinese): [installer/Install-Guide.md](installer/Install-Guide.md)
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

@@ -6,6 +6,7 @@
 [![AutoCAD](https://img.shields.io/badge/AutoCAD-2021--2024-red)](#运行前提)
 [![MCP](https://img.shields.io/badge/MCP-stdio-green)](#mcp-客户端配置)
 [![Version](https://img.shields.io/badge/version-1.23.0-orange)](CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 **DSHCadReader** 是一款面向 **AutoCAD 原生内核（支持 AutoCAD 2021–2024）** 的 **Model Context Protocol (MCP)** 服务与 .NET 插件。它通过无界面 AutoCAD Core Console (`accoreconsole.exe`) 驱动原生 DWG 读写、几何与标注批量编辑、图纸体检、多图联动核对、参数化钣金展开放样、原生 PNG 预览以及 PDF / DXF 导出，让各类 AI 智能体能够安全、精准、可验证地完成真实工程图任务。
 
@@ -173,3 +174,9 @@ powershell -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1
 - 版本变更日志：[CHANGELOG.md](CHANGELOG.md)
 - 详细架构与功能参考：[PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md)
 - 安装与多客户端部署指南：[installer/Install-Guide.md](installer/Install-Guide.md)
+
+---
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
